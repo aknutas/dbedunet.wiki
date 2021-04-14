@@ -1,0 +1,3 @@
+The next webinar event will be on the 6th of May, from 11AM until noon in Zoom (Finnish time).
+
+All participants are invited, but receiving the link requires registration in advance to avoid the Zoom bombing phenomenon. Please register here to receive the Zoom call link: [https://lut.zoom.us/meeting/register/u5YucOutqzgtHd21spzF1Gpn2zSrbYEOBedn](https://lut.zoom.us/meeting/register/u5YucOutqzgtHd21spzF1Gpn2zSrbYEOBedn)
