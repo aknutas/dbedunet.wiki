@@ -1,4 +1,4 @@
-The next webinar event for the database educator's network will be on the **6th of May, from 10AM until noon** in Zoom (Finnish time).
+The next webinar event for the database educator's network will be on the **6th of May, from 10AM until 11AM** in Zoom (Finnish time).
 
 The program includes a presentation on online learning materials by Toni Taipalus from University of Jyväskylä and discussion of upcoming network agenda.
 
